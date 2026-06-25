@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<span style="color: #C0C0C0;">
+    <h2>WELCOME FOR RATING</h2>
+</span>
+
+{% if rat > 4 %}
+    <span style="color: #C0C0C0;">
+        <h3>Thanks for such a good response</h3>
+    </span>
+
+{% elif rat < 3 %}
+    <span style="color: #C0C0C0;">
+        <h3>Sorry for the disappointment</h3>
+    </span>
+
+{% else %}
+    <span style="color: #C0C0C0;">
+        <h3>Thank you for your feedback</h3>
+    </span>
+
+{% endif %}
+
+{% endblock %}

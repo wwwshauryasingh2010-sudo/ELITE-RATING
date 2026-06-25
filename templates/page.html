@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}REVIEW PAGE {% endblock %}
+{% block content %}
+
+<span style="color: #C0C0C0;"><h2>this is rating page...</h2></span>
+<form action="/page1" method="POST">
+    <span style="color: #C0C0C0;"><label for="rating">RATING </label></span><br>
+    <input id="rating" name="rating" type="number" placeholder="WRITE RATING :"required><br><hr><br><br><br>
+    
+
+
+
+    <span style="color:#C0C0C0;"><label for="review">WRITE REVIEW :</label></span><br>
+    <input id="review" name="review" type="text" placeholder="REVIEWS WRITING :">
+
+    <input type="submit" value="LAUCH">
+
+</form>
+
+
+
+
+{% endblock %}
